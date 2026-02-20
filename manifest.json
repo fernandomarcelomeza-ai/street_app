@@ -1,0 +1,21 @@
+{
+  "name": "Street Monkey - Tu Menú Digital",
+  "short_name": "SM Menú",
+  "description": "Gestiona tu menú y recibe pedidos. Tus clientes pueden ver el menú e instalarlo en su dispositivo.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1F2937",
+  "theme_color": "#F59E0B",
+  "icons": [
+    {
+      "src": "https://assets.aistudio.google.com/experiments/v1/a027a731-032a-45a6-8153-1250119e7a2e.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://assets.aistudio.google.com/experiments/v1/1592c300-6715-46f3-a794-1a938b814a1c.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

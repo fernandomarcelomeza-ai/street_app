@@ -1,0 +1,7 @@
+{
+  "name": "Remix: Copy of street monkey menu app",
+  "description": "agregar venta de pedidos ya",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
